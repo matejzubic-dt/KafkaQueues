@@ -7,6 +7,15 @@
 
 **DISCLAIMER:** These classes are for LOCAL TESTING only. They assume a Kafka broker is running at localhost:9092.
 
+### 0. PREREQUISITES
+Ensure you have the following installed on your local machine:
+
+* **Java Development Kit (JDK) 22+**
+* **Apache Maven (3.9+)**
+* **Docker & Docker Compose** (or alternative): 
+    * Required to run the local Kafka broker environment.
+    * [Setup Kafka with Queues enabled](https://developer.confluent.io/confluent-tutorials/queues-for-kafka/#:~:text=Docker-,instructions,-Prerequisites) (focus on Docker instructions dropdown at the bottom of the page)  
+
 ### 1. PREPARE THE PROJECT
 Run this command to compile and copy dependencies:
 ```mvn clean package -DskipTests && mvn dependency:copy-dependencies -DoutputDirectory=target/lib```
