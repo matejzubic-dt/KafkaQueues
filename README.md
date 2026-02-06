@@ -1,7 +1,9 @@
 <center><h1> Queues for Kafka introduction </h1></center>
 
 [Brief Queues For Kafka Introduction](https://syntio.atlassian.net/wiki/spaces/SL/pages/3380838401/Kafka+4.2+-+Share+Groups+Queues+for+Kafka)
+
 [Detailed Overview](https://cwiki.apache.org/confluence/display/KAFKA/KIP-932%3A+Queues+for+Kafka#KIP932:QueuesforKafka-ProposedChanges) (focus on Proposed changes section)
+
 [KafkaShareConsumer Java Client Doc](https://kafka.apache.org/40/javadoc/org/apache/kafka/clients/consumer/KafkaShareConsumer.html)
 
 ## Running Kafka Clients Examples
